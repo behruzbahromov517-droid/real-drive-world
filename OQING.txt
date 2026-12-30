@@ -1,0 +1,7 @@
+Real Drive World
+
+Ishga tushirish: ZIP faylni papkaga to‘liq chiqaring va index.html ni brauzerda oching.
+index.html va newcars.js bitta papkada tursin.
+Three.js kutubxonasi internetdan yuklanadi, shuning uchun internet kerak.
+Do‘stlar bilan onlayn rejim faqat claude.ai sahifasida ishlaydi.
+3D modellar o‘z mualliflariga tegishli: o‘yinni tarqatishdan oldin litsenziyalarini tekshiring.
